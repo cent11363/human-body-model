@@ -6,6 +6,8 @@
 
 ![筋肉、骨格、内臓、血管、神経を横に並べた画面](screenshot.png)
 
+**鶏版: https://cent11363.github.io/human-body-model/chicken/**([説明](chicken/README.md))
+
 ## できること
 
 - パーツを1つずつ、左右セットで、または系統ごとに外す・動かす・戻す
@@ -31,6 +33,7 @@ three.js と meshoptimizer(どちらも MIT)は CDN から読み込むので、�
 |---|---|
 | `index.html` `app.js` `tours.js` | 画面、3D表示と操作、「しくみ」の台本 |
 | `data/` | 加工済みの3Dデータ |
+| `chicken/` | 鶏版の模型一式 |
 | `tools/` | 原データから `data/` を作り直すスクリプト |
 
 作り直すには Python 3 と Node.js が必要です。
@@ -48,6 +51,8 @@ tools/build.sh
 
 ## ライセンス
 
-3Dデータ: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan
+人体の3Dデータ: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan
+
+鶏版の3Dデータは独自に作ったもので、BodyParts3D を使っていません。
 
 変更点と条件は [LICENSE-DATA.md](LICENSE-DATA.md) を見てください。プログラム部分のライセンスは未設定です。

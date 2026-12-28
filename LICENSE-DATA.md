@@ -1,6 +1,6 @@
 # 3Dデータのライセンス / License of the 3D data
 
-対象: `data/*.json` の3D形状(加工後のデータ)、および `screenshot.png`
+対象: `data/*.json` の3D形状(加工後のデータ)、および `screenshot.png`。`chicken/` 以下は独自に作ったもので、対象外です。
 
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan
 
