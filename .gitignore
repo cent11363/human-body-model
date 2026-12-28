@@ -1,0 +1,4 @@
+tools/work
+tools/node_modules
+tools/package-lock.json
+__pycache__/

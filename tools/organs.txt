@@ -1,0 +1,204 @@
+skin|皮膚|skin|体を包む最大の臓器(面積は成人で約1.6〜2 m²)。水分を保ち、外敵を防ぎ、汗で体温を調節し、触・圧・痛・温度を感じる
+adrenal gland|副腎|endo|腎臓の上に乗る内分泌腺。皮質はコルチゾールやアルドステロン、髄質はアドレナリンを分泌する
+pituitary gland|下垂体|endo|小指の先ほどの内分泌の司令塔。成長ホルモンや、甲状腺・副腎・性腺を刺激するホルモンを出す
+pineal body|松果体|endo|夜にメラトニンを分泌し、睡眠と体内時計を調節する
+lobe of thymus|胸腺|lymph|T細胞を育てる免疫の学校。思春期を過ぎると縮み、脂肪に置き換わっていく
+spleen|脾臓|lymph|古い赤血球を壊し、血液中の異物に免疫反応を起こす。左の肋骨の奥にある
+amygdala|扁桃体|brain|恐怖や不安などの情動を生み、記憶に感情の重みをつける
+accessory short gyrus|副短回|brain|島皮質の前方にある小さな脳回
+angular gyrus|角回|brain|文字・言葉・数の理解に関わる頭頂葉の領域
+anterior commissure|前交連|brain|左右の側頭葉などをつなぐ神経線維の束
+anterior limb of internal capsule|内包(前脚)|brain|大脳皮質と視床・脳幹を結ぶ線維の通り道
+anterior part of superior temporal gyrus|上側頭回(前部)|brain|音の処理に関わる側頭葉の領域
+posterior part of superior temporal gyrus|上側頭回(後部)|brain|多くの人で左側が言葉の理解(ウェルニッケ野)を担う
+brachium of inferior colliculus|下丘腕|brain|聴覚情報を下丘から内側膝状体へ送る
+brachium of superior colliculus|上丘腕|brain|視覚情報を上丘へ送る
+caudate nucleus|尾状核|brain|大脳基底核の一部。運動の選択や習慣の学習に関わる
+central canal of spinal cord|脊髄中心管|brain|脊髄の中央を通る、脳脊髄液で満たされた細い管
+cerebellum|小脳|brain|運動のタイミングとバランスを微調整する。脳の神経細胞の約8割が集まる
+cerebral aqueduct|中脳水道|brain|第三脳室と第四脳室をつなぐ、脳脊髄液の細い通り道
+choroid plexus of cerebral hemisphere|脈絡叢|brain|脳脊髄液をつくる組織。1日に約500 mLを産生する
+cingulate gyrus|帯状回|brain|感情・痛み・注意の制御に関わる
+commissure of fornix of forebrain|脳弓交連|brain|左右の海馬をつなぐ線維
+corpus callosum|脳梁|brain|左右の大脳半球を結ぶ約2億本の神経線維の束
+fornix of forebrain|脳弓|brain|海馬から乳頭体などへ記憶の信号を運ぶ弓形の線維束
+fourth ventricle|第四脳室|brain|脳幹と小脳の間の空間。ここから脳脊髄液が脳の表面へ出る
+fusiform gyrus|紡錘状回|brain|顔や文字を見分ける
+globus pallidus|淡蒼球|brain|大脳基底核の出口。不要な運動を抑える
+habenula|手綱|brain|報酬が得られなかったときなどに働く小さな核
+hippocampus|海馬|brain|新しい記憶をつくる。タツノオトシゴに似た形が名の由来
+hypothalamus, nsn|視床下部|brain|体温・食欲・睡眠・ホルモンを調節する自律神経の最高中枢
+inferior colliculus|下丘|brain|聴覚の中継点。音の方向に反応する
+inferior temporal gyrus|下側頭回|brain|見た物が何かを認識する
+insula|島皮質|brain|外側溝の奥に隠れた皮質。味覚や内臓感覚、痛みに関わる
+interpeduncular fossa|脚間窩|brain|左右の大脳脚の間のくぼみ。動眼神経が出る
+interventricular foramen|室間孔|brain|側脳室と第三脳室をつなぐ孔
+lamina terminalis|終板|brain|第三脳室の前壁をつくる薄い膜
+lateral geniculate body|外側膝状体|brain|網膜からの視覚情報を視覚野へ中継する
+medial geniculate body|内側膝状体|brain|聴覚情報を聴覚野へ中継する
+lateral ventricle|側脳室|brain|大脳の中にある最大の脳室。脳脊髄液で満たされる
+mammillary body|乳頭体|brain|記憶回路の一部をなす小さな丸い核
+medulla oblongata|延髄|brain|呼吸・心拍・血圧・嚥下を制御する生命維持の中枢
+midbrain, nsn|中脳|brain|眼球運動や姿勢の反射を担う脳幹の上部
+peduncle of midbrain|大脳脚|brain|大脳から下りる運動神経の線維が通る
+pons|橋|brain|大脳と小脳をつなぎ、呼吸のリズムや顔の感覚に関わる
+middle frontal gyrus|中前頭回|brain|計画・判断・作業記憶を担う
+superior frontal gyrus|上前頭回|brain|自発的な行動や自己認識に関わる
+orbital gyri straight gyrus|眼窩回・直回|brain|前頭葉の底面。報酬の価値判断や嗅覚に関わる
+middle temporal gyrus|中側頭回|brain|言葉の意味や物の動きの認識に関わる
+occipital lobe|後頭葉|brain|目からの情報を受け取り、形や色を分析する視覚の中枢
+optic chiasm|視交叉|brain|左右の視神経が交わり、鼻側の網膜の線維だけが反対側へ渡る
+optic nerve|視神経|brain|網膜の信号を脳へ送る約100万本の神経線維
+optic tract|視索|brain|視交叉から外側膝状体までの視覚の経路
+parahippocampal gyrus|海馬傍回|brain|風景や場所の記憶に関わる
+postcentral gyrus|中心後回(一次体性感覚野)|brain|触覚・痛覚・温度覚を受け取る。体の部位ごとに担当領域が並ぶ
+precentral gyrus|中心前回(一次運動野)|brain|体を動かす命令を出す。右脳が左半身、左脳が右半身を動かす
+posterior commissure|後交連|brain|左右の対光反射をそろえる線維
+putamen|被殻|brain|大脳基底核の一部。運動の調節や習慣化に関わる
+septum pellucidum|透明中隔|brain|左右の側脳室を隔てる薄い膜
+stria medullaris of thalamus|視床髄条|brain|手綱へ向かう線維の束
+stria terminalis|分界条|brain|扁桃体と視床下部を結ぶ線維
+superior colliculus|上丘|brain|視線を素早く動かす反射の中枢
+superior parietal lobule precuneus|上頭頂小葉・楔前部|brain|空間の中での体の位置を把握する
+supramarginal gyrus|縁上回|brain|音韻の処理や道具の使い方に関わる
+thalamus|視床|brain|嗅覚以外のほぼすべての感覚を大脳皮質へ中継する
+third ventricle|第三脳室|brain|左右の視床の間にある、脳脊髄液の空間
+tuber cinereum|灰白隆起|brain|視床下部の底。下垂体へつながる
+white matter structure of cerebral hemisphere|大脳白質|brain|皮質どうしや脳幹を結ぶ神経線維の集まり。髄鞘の脂質で白く見える
+ear|耳(耳介)|sense|音を集めて外耳道へ導く。凹凸が音の上下方向の手がかりになる
+eyeball|眼球|sense|直径約24 mm。角膜と水晶体で光を曲げ、網膜に像を結ぶ
+anterior papillary muscle of ventricle|前乳頭筋|heart|腱索を引き、心室が縮むとき弁がめくれ返るのを防ぐ
+posterior papillary muscle of ventricle|後乳頭筋|heart|腱索を引き、心室が縮むとき弁がめくれ返るのを防ぐ
+papillary muscle of ventricle, nsn|乳頭筋(左心室)|heart|腱索を引き、僧帽弁の逆流を防ぐ
+septal papillary muscle of ventricle|中隔乳頭筋|heart|腱索を引き、三尖弁の逆流を防ぐ
+mitral valve|僧帽弁|heart|左心房から左心室への一方通行の弁。2枚の弁尖をもつ
+tricuspid valve|三尖弁|heart|右心房から右心室への一方通行の弁。3枚の弁尖をもつ
+pulmonary valve|肺動脈弁|heart|右心室から肺へ送った血液の逆流を防ぐ
+wall of heart|心臓壁(心筋)|heart|1日に約10万回拍動し、全身へ血液を送る筋肉の壁。左心室が最も厚い
+anterior interventricular branch of coronary artery, nsn|冠動脈 前室間枝|heart|左心室の前壁と中隔に血液を送る。詰まると広い範囲の心筋梗塞になる
+circumflex branch of coronary artery|冠動脈 回旋枝|heart|左心室の側壁・後壁に血液を送る
+marginal branch of coronary artery|冠動脈 鋭縁枝|heart|右心室の縁に血液を送る
+posterior interventricular branch of coronary artery, nsn|冠動脈 後室間枝|heart|心臓の後面と中隔後部に血液を送る
+posterolateral branch of coronary artery|冠動脈 後側壁枝|heart|左心室の後側壁に血液を送る
+set of interventricular septal branches of coronary artery|冠動脈 中隔枝|heart|心室中隔と刺激伝導系に血液を送る
+stem of coronary artery|左冠動脈 主幹部|heart|大動脈の付け根から出て、前室間枝と回旋枝に分かれる
+trunk of coronary artery|右冠動脈|heart|右心室と、多くの人で洞房結節・房室結節に血液を送る
+coronary sinus|冠状静脈洞|heart|心筋を巡った静脈血を集め、右心房へ注ぐ
+great cardiac vein|大心臓静脈|heart|左心室前面の静脈血を冠状静脈洞へ運ぶ
+middle cardiac vein|中心臓静脈|heart|心臓後面の静脈血を運ぶ
+set of anterior cardiac veins|前心臓静脈|heart|右心室前面の血液を直接右心房へ運ぶ
+set of posterior veins of ventricle|左心室後静脈|heart|左心室後面の静脈血を運ぶ
+arch of aorta|大動脈弓|artery|頭と腕へ向かう3本の太い動脈が分かれる
+ascending aorta|上行大動脈|artery|左心室から出る、直径約3 cmの人体最大の動脈の始まり
+descending aorta|下行大動脈|artery|胸から腹へ下り、内臓と下半身へ血液を送る
+brachiocephalic artery, nsn|腕頭動脈|artery|右の腕と頭へ血液を送る。左にはない
+celiac artery|腹腔動脈|artery|胃・肝臓・脾臓・膵臓へ血液を送る
+common carotid artery|総頸動脈|artery|頭と顔へ血液を送る。首で脈を触れる
+common hepatic artery|総肝動脈|artery|肝臓へ酸素の多い血液を送る
+common iliac artery|総腸骨動脈|artery|大動脈が第4腰椎の高さで左右に分かれたもの
+external iliac artery|外腸骨動脈|artery|脚へ向かい、鼠径靱帯の下で大腿動脈になる
+internal iliac artery|内腸骨動脈|artery|骨盤の臓器と殿部に血液を送る
+gastric artery|左胃動脈|artery|胃の小弯に血液を送る
+inferior mesenteric artery|下腸間膜動脈|artery|下行結腸から直腸上部に血液を送る
+superior mesenteric artery|上腸間膜動脈|artery|小腸と結腸の前半に血液を送る
+pulmonary artery|肺動脈|artery|心臓から肺へ、酸素の少ない血液を運ぶ。動脈だが中身は静脈血
+renal artery|腎動脈|artery|腎臓へ、心拍出量の約2割もの血液を送る
+splenic artery|脾動脈|artery|膵臓の上を蛇行し、脾臓へ向かう
+subclavian artery|鎖骨下動脈|artery|鎖骨の下を通り、腕へ血液を送る
+brachiocephalic vein|腕頭静脈|vein|頭と腕の静脈血を集め、上大静脈へ注ぐ
+common iliac vein|総腸骨静脈|vein|脚と骨盤の静脈血を集め、下大静脈になる
+external iliac vein|外腸骨静脈|vein|脚からの静脈血を運ぶ
+internal iliac vein|内腸骨静脈|vein|骨盤内の静脈血を運ぶ
+inferior vena cava|下大静脈|vein|下半身の血液を右心房へ戻す、人体最大の静脈
+superior vena cava|上大静脈|vein|頭と腕の血液を右心房へ戻す
+internal jugular vein|内頸静脈|vein|脳の静脈血を心臓へ戻す
+pulmonary vein|肺静脈|vein|肺で酸素を受け取った血液を左心房へ運ぶ。静脈だが中身は動脈血
+renal vein|腎静脈|vein|ろ過された血液を下大静脈へ戻す
+splenic vein|脾静脈|vein|脾臓の血液を門脈へ運ぶ
+subclavian vein|鎖骨下静脈|vein|腕の静脈血を運ぶ
+superior mesenteric vein|上腸間膜静脈|vein|小腸で吸収した栄養を含む血液を門脈へ運ぶ
+bronchus|気管支|resp|気管から左右に分かれ、20回以上枝分かれして肺胞に至る空気の道
+trachea|気管|resp|長さ約10〜12 cm。C字形の軟骨でつぶれないように支えられる
+thyroid cartilage|甲状軟骨|resp|喉頭を守る盾形の軟骨。前の出っ張りが「のどぼとけ」
+lower lobe of lung|肺(下葉)|resp|肺の後ろ下部を占める。呼吸による動きが大きい
+middle lobe of lung|右肺(中葉)|resp|右肺だけにある葉。左肺は心臓があるため2葉しかない
+upper lobe of lung|肺(上葉)|resp|鎖骨の上まで達する。肺全体で肺胞は約3億個以上あり、ガス交換を行う
+set of nasal cartilages|鼻軟骨|resp|鼻先の形を保ち、空気の入り口を開いておく
+appendix|虫垂|digest|盲腸の先の細い管。リンパ組織が多く、炎症を起こすと虫垂炎になる
+colon, nsn|結腸|digest|水分と電解質を吸収し、便をつくる。無数の腸内細菌がすむ
+free taenia|自由ヒモ|digest|結腸の縦走筋が集まった3本の帯の一つ
+mesocolic taenia|間膜ヒモ|digest|結腸間膜の付着部に沿う縦走筋の帯
+omental taenia|大網ヒモ|digest|大網の付着部に沿う縦走筋の帯
+duodenum|十二指腸|digest|約25 cm。胆汁と膵液が注ぎ、本格的な消化が始まる
+jejunum|空腸|digest|小腸の前半。ひだが多く、栄養の大部分を吸収する
+ileum|回腸|digest|小腸の後半。ビタミンB12と胆汁酸を吸収する
+esophagus|食道|digest|約25 cm。波打つ蠕動運動で食物を胃へ送る
+stomach|胃|digest|強い酸とペプシンで食物を粥状にする。約1〜1.5 Lまで膨らむ
+liver|肝臓|digest|体内最大の内臓(約1.2〜1.5 kg)。代謝・解毒・胆汁の産生など多くの働きを担う
+gallbladder|胆嚢|digest|胆汁を濃縮して蓄え、脂肪を食べると十二指腸へ放出する
+pancreas, nsn|膵臓|digest|消化酵素を含む膵液を出し、インスリンとグルカゴンで血糖を調節する
+pancreatic duct|膵管|digest|膵液を十二指腸へ運ぶ管
+rectum|直腸|digest|便をためて便意を起こす、大腸の終わり
+gingiva of lower jaw|下顎の歯肉|digest|歯の根元を覆って守る粘膜
+gingiva of upper jaw|上顎の歯肉|digest|歯の根元を覆って守る粘膜
+labial part of mouth, nsn|口唇|digest|食物を取り込み、発音や表情をつくる
+kidney|腎臓|urin|1日に約150〜180 Lの原尿をろ過し、99%を再吸収して尿をつくる。血圧と造血も調節する
+ureter|尿管|urin|腎臓から膀胱へ、蠕動運動で尿を送る約25〜30 cmの管
+urinary bladder|膀胱|urin|尿をためる筋肉の袋。容量は約300〜500 mL
+urethra|尿道|urin|膀胱から体外へ尿を出す管。男性では精液の通路も兼ねる
+corpus cavernosum of penis|陰茎海綿体|genital|血液が満ちることで勃起を起こす組織
+corpus spongiosum of penis, nsn|尿道海綿体|genital|尿道を包み、つぶれないように守る
+glans penis|亀頭|genital|尿道海綿体の先端が膨らんだ部分
+deferent duct|精管|genital|精子を精巣上体から運ぶ約40 cmの管
+epididymis|精巣上体|genital|精子を成熟させて蓄える
+prostate|前立腺|genital|膀胱の下で尿道を囲み、精液の一部をつくる
+seminal vesicle|精嚢|genital|精液の大半を占める、糖を含む液をつくる
+testis|精巣|genital|精子と男性ホルモン(テストステロン)をつくる
+clavicle|鎖骨|bone|腕と体幹をつなぐ唯一の骨の連結。骨折しやすい
+scapula|肩甲骨|bone|背中の三角形の骨。筋肉に支えられて肋骨の上を滑り、腕の動きを広げる
+humerus|上腕骨|bone|肩から肘までの長い骨。球形の骨頭が肩関節をつくる
+radius|橈骨|bone|前腕の親指側の骨。手のひらを返すと尺骨の周りを回る
+ulna|尺骨|bone|前腕の小指側の骨。上端の肘頭が肘の出っ張り
+scaphoid|舟状骨|bone|手根骨の一つ。転倒で手をつくと折れやすい
+lunate|月状骨|bone|手根骨の中央にある三日月形の骨
+triquetral|三角骨|bone|小指側にある手根骨
+pisiform|豆状骨|bone|手首の小指側で触れる、豆粒ほどの骨
+trapezium|大菱形骨|bone|親指の付け根の鞍関節をつくり、対立運動を可能にする
+trapezoid|小菱形骨|bone|人差し指の中手骨を支える手根骨
+capitate|有頭骨|bone|手根骨で最大。手首の動きの中心になる
+hamate|有鈎骨|bone|手のひら側に鈎状の突起をもつ手根骨
+hip bone|寛骨|bone|腸骨・坐骨・恥骨が癒合した骨盤の骨。大腿骨頭がはまる寛骨臼をもつ
+sacrum|仙骨|bone|5個の仙椎が癒合した骨。上半身の重さを骨盤へ伝える
+femur|大腿骨|bone|人体で最も長く丈夫な骨。身長の約4分の1の長さがある
+patella|膝蓋骨|bone|膝のお皿。大腿四頭筋の力を効率よく伝える滑車の役目
+tibia|脛骨|bone|すねの太い骨。体重の大部分を支える
+fibula|腓骨|bone|すねの外側の細い骨。足首の外くるぶしをつくる
+talus|距骨|bone|脛骨から体重を受け取る足首の骨。筋肉が1本も付かない
+calcaneus|踵骨|bone|かかとの骨。足で最も大きく、着地の衝撃を受ける
+navicular bone of foot|舟状骨(足)|bone|足の内側アーチの要
+cuboid bone|立方骨|bone|足の外側アーチを支える
+medial cuneiform bone|内側楔状骨|bone|足の親指側でアーチをつくる
+intermediate cuneiform bone|中間楔状骨|bone|第2中足骨を支えるくさび形の骨
+lateral cuneiform bone|外側楔状骨|bone|第3中足骨を支えるくさび形の骨
+sesamoid bone of foot|種子骨(足)|bone|親指の付け根の下で、腱の滑車になる
+body of sternum|胸骨体|bone|胸の中央の平らな骨。心肺蘇生で圧迫する位置
+manubrium|胸骨柄|bone|胸骨の上部。鎖骨と第1肋骨がつながる
+xiphoid process|剣状突起|bone|胸骨の下端の小さな突起
+frontal bone|前頭骨|bone|額と眼窩の屋根をつくる。中に前頭洞をもつ
+parietal bone|頭頂骨|bone|頭の上と横を覆う左右一対の骨
+occipital bone|後頭骨|bone|後頭部と頭蓋底の骨。大後頭孔を脊髄が通る
+temporal bone|側頭骨|bone|内部に中耳と内耳を収める。体で最も硬い部分を含む
+sphenoid bone|蝶形骨|bone|頭蓋底の中央にある蝶の形の骨。くぼみに下垂体が収まる
+ethmoid|篩骨|bone|鼻腔の天井の軽い骨。無数の小孔を嗅神経が通る
+vomer|鋤骨|bone|鼻中隔の下部をつくる薄い骨
+nasal bone|鼻骨|bone|鼻すじの上部をつくる小さな骨
+lacrimal bone|涙骨|bone|目頭の奥にある、涙の通り道をつくる骨
+palatine bone|口蓋骨|bone|口の天井の後ろ側をつくる
+inferior nasal concha|下鼻甲介|bone|吸った空気を温め、湿らせるひだの芯
+maxilla|上顎骨|bone|上の歯を支え、中に上顎洞をもつ
+zygomatic bone|頬骨|bone|頬の出っ張りをつくる
+mandible|下顎骨|bone|下あごの骨。頭蓋で大きく動く唯一の骨
+hyoid bone|舌骨|bone|他の骨と関節をつくらず、筋肉に吊られたU字形の骨。舌と嚥下を支える
+atlas|環椎(第1頸椎)|bone|頭を乗せる輪状の椎骨。「はい」とうなずく動きをつくる
+axis|軸椎(第2頸椎)|bone|歯突起を軸に環椎が回り、「いいえ」の動きをつくる
+costal cartilage|肋軟骨(第8〜10)|cart|肋骨弓をつくる軟骨

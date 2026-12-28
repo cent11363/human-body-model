@@ -1,0 +1,230 @@
+abdominal part of pectoralis major|大胸筋(腹部)|t|1|内側・外側胸筋神経|腕を内側へ引き寄せ、下方へ引く
+clavicular part of pectoralis major|大胸筋(鎖骨部)|t|1|外側胸筋神経|腕を前へ持ち上げ、内側へ引き寄せる
+sternocostal part of pectoralis major|大胸筋(胸肋部)|t|1|内側・外側胸筋神経|腕を強く内側へ引き寄せる。腕立て伏せの主役
+pectoralis minor|小胸筋|t|2|内側胸筋神経|肩甲骨を前下方へ引き、深呼吸では肋骨を持ち上げる
+serratus anterior|前鋸筋|t|2|長胸神経|肩甲骨を前へ押し出す。のこぎり歯状に肋骨から起こる
+subclavius|鎖骨下筋|t|2|鎖骨下筋神経|鎖骨を下へ引き、胸鎖関節を安定させる
+external intercostal muscle|外肋間筋|t|3|肋間神経|肋骨を引き上げ、息を吸う
+internal intercostal muscle|内肋間筋|t|3|肋間神経|肋骨を引き下げ、強く息を吐く
+innermost intercostal muscle|最内肋間筋|t|3|肋間神経|内肋間筋とともに呼気を助ける
+transversus thoracis|胸横筋|t|3|肋間神経|胸郭の内面から肋軟骨を引き下げる
+diaphragm|横隔膜|t|3|横隔神経(C3〜C5)|吸気の主力。収縮するとドームが下がり、胸腔が広がって肺に空気が入る
+external oblique|外腹斜筋|t|1|肋間神経(下位)・肋下神経|体幹を反対側へひねり、同側へ曲げる
+internal oblique|内腹斜筋|t|2|肋間神経(下位)・腸骨下腹神経ほか|体幹を同側へひねる。外腹斜筋と線維が直交する
+transversus abdominis|腹横筋|t|3|肋間神経(下位)・腸骨下腹神経ほか|腹部を帯のように締め、腹圧を高める
+rectus abdominis|腹直筋|t|1|肋間神経(下位)|体幹を前に曲げる。腱画で区切られ「割れた腹筋」に見える
+pyramidalis|錐体筋|t|2|肋下神経|白線を張る小さな筋。欠けている人も多い
+linea alba|白線|t|1||左右の腹筋の腱膜が正中で合わさった丈夫な帯
+inguinal ligament|鼠径靱帯|t|2||外腹斜筋腱膜の下縁。体幹と下肢の境で、下を大腿動静脈が通る
+quadratus lumborum|腰方形筋|t|3|腰神経叢|体幹を横に曲げ、第12肋骨を固定する
+psoas major|大腰筋|t|3|腰神経叢|腸骨筋とともに股関節を曲げる最も強い筋。背骨と脚をつなぐ
+iliacus|腸骨筋|l|3|大腿神経|大腰筋と合流して腸腰筋となり、股関節を曲げる
+ascending part of trapezius|僧帽筋(上行部)|t|1|副神経|肩甲骨を下へ引き、上方へ回旋させる
+descending part of trapezius|僧帽筋(下行部)|t|1|副神経|肩をすくめる。肩こりを感じやすい部分
+transverse part of trapezius|僧帽筋(横行部)|t|1|副神経|肩甲骨を背骨へ引き寄せる
+latissimus dorsi|広背筋|t|1|胸背神経|腕を後ろ下へ引く、人体で最も面積の広い筋。懸垂で働く
+rhomboid major|大菱形筋|t|2|肩甲背神経|肩甲骨を背骨側へ引き上げる
+rhomboid minor|小菱形筋|t|2|肩甲背神経|肩甲骨を背骨側へ引き上げる
+levator scapulae|肩甲挙筋|t|2|肩甲背神経・頸神経|肩甲骨を引き上げる
+serratus posterior inferior|下後鋸筋|t|2|肋間神経(下位)|下位の肋骨を引き下げる
+serratus posterior superior|上後鋸筋|t|2|肋間神経(上位)|上位の肋骨を引き上げる
+iliocostalis cervicis|頸腸肋筋|t|3|脊髄神経後枝|首を反らし、横に曲げる(脊柱起立筋)
+iliocostalis lumborum|腰腸肋筋|t|3|脊髄神経後枝|腰を反らし、横に曲げる(脊柱起立筋)
+iliocostalis thoracis|胸腸肋筋|t|3|脊髄神経後枝|背中を反らし、横に曲げる(脊柱起立筋)
+longissimus capitis|頭最長筋|t|3|脊髄神経後枝|頭を後ろへ反らし、同側へ回す
+longissimus cervicis|頸最長筋|t|3|脊髄神経後枝|首を反らす(脊柱起立筋)
+longissimus thoracis|胸最長筋|t|3|脊髄神経後枝|背骨を反らして姿勢を保つ、脊柱起立筋の中心
+spinalis cervicis|頸棘筋|t|3|脊髄神経後枝|首を反らす
+spinalis thoracis|胸棘筋|t|3|脊髄神経後枝|胸椎を反らす
+semispinalis capitis|頭半棘筋|t|3|脊髄神経後枝|頭を支え、後ろへ反らす
+semispinalis cervicis|頸半棘筋|t|3|脊髄神経後枝|首を反らし、反対側へ回す
+semispinalis thoracis|胸半棘筋|t|3|脊髄神経後枝|胸椎を反らし、反対側へ回す
+splenius capitis|頭板状筋|t|2|脊髄神経後枝|頭を反らし、同側へ回す
+splenius cervicis|頸板状筋|t|2|脊髄神経後枝|首を反らし、同側へ回す
+multifidus|多裂筋|t|3|脊髄神経後枝|椎骨どうしをつなぎ、背骨を一つずつ安定させる
+cervical rotator|頸回旋筋|t|3|脊髄神経後枝|隣り合う頸椎をわずかに回す
+thoracic rotator|胸回旋筋|t|3|脊髄神経後枝|隣り合う胸椎をわずかに回す
+lumbar rotator|腰回旋筋|t|3|脊髄神経後枝|腰椎をわずかに回し、位置を感知する
+set of anterior cervical intertransversarii|頸前横突間筋|t|3|頸神経前枝|頸椎を横に曲げる
+set of posterior cervical intertransversarii|頸後横突間筋|t|3|脊髄神経|頸椎を横に曲げる
+set of lateral lumbar intertransversarius muscles|腰外側横突間筋|t|3|脊髄神経前枝|腰椎を横に曲げる
+set of medial lumbar intertransversarius muscles|腰内側横突間筋|t|3|脊髄神経後枝|腰椎を横に曲げる
+set of interspinales cervicis|頸棘間筋|t|3|脊髄神経後枝|頸椎の棘突起どうしを近づける
+set of interspinales lumborum|腰棘間筋|t|3|脊髄神経後枝|腰椎の棘突起どうしを近づける
+set of interspinales thoracis|胸棘間筋|t|3|脊髄神経後枝|胸椎の棘突起どうしを近づける
+set of levatores costarum breves|短肋骨挙筋|t|3|脊髄神経後枝|すぐ下の肋骨を引き上げる
+set of levatores costarum longi|長肋骨挙筋|t|3|脊髄神経後枝|2つ下の肋骨を引き上げる
+aponeurosis of epicranius|帽状腱膜|h|1||前頭筋と後頭筋をつなぐ、頭頂部の薄い腱の膜
+frontalis|前頭筋|h|1|顔面神経|眉を上げ、額に横じわをつくる
+occipitalis|後頭筋|h|1|顔面神経|頭皮を後ろへ引く
+temporoparietalis|側頭頭頂筋|h|1|顔面神経|耳の上の頭皮を張る
+temporalis|側頭筋|h|2|下顎神経(三叉神経)|あごを閉じ、後ろへ引く
+deep part of masseter|咬筋(深部)|h|2|下顎神経(三叉神経)|あごを強く閉じる
+superficial part of masseter|咬筋(浅部)|h|1|下顎神経(三叉神経)|あごを強く閉じ、前へ出す。噛みしめると頬で触れる
+lower head of lateral pterygoid|外側翼突筋(下頭)|h|3|下顎神経(三叉神経)|口を開け、あごを前へ出す
+upper head of lateral pterygoid|外側翼突筋(上頭)|h|3|下顎神経(三叉神経)|口を閉じるとき顎関節の円板を支える
+medial pterygoid|内側翼突筋|h|3|下顎神経(三叉神経)|あごを閉じ、すりつぶす動きをつくる
+buccinator|頬筋|h|2|顔面神経|頬を歯に押しつけ、食物を歯列に戻す。吹奏にも使う
+orbicularis oris|口輪筋|h|1|顔面神経|唇を閉じ、すぼめる
+orbital part of orbicularis oculi|眼輪筋(眼窩部)|h|1|顔面神経|目を強くつぶる
+palpebral part of orbicularis oculi|眼輪筋(眼瞼部)|h|1|顔面神経|まばたきで軽くまぶたを閉じる
+corrugator supercilii|皺眉筋|h|2|顔面神経|眉間に縦じわを寄せる
+procerus|鼻根筋|h|1|顔面神経|鼻の付け根に横じわをつくる
+nasalis|鼻筋|h|1|顔面神経|鼻の穴を狭めたり広げたりする
+depressor septi nasi|鼻中隔下制筋|h|2|顔面神経|鼻中隔を下へ引く
+levator anguli oris|口角挙筋|h|2|顔面神経|口角を引き上げる
+levator labii superioris|上唇挙筋|h|1|顔面神経|上唇を引き上げる
+levator labii superioris alaeque nasi|上唇鼻翼挙筋|h|1|顔面神経|上唇と小鼻を引き上げる
+zygomaticus major|大頬骨筋|h|1|顔面神経|口角を斜め上へ引く「笑いの筋」
+zygomaticus minor|小頬骨筋|h|1|顔面神経|上唇を斜め上へ引く
+risorius|笑筋|h|1|顔面神経|口角を横へ引き、えくぼをつくる
+depressor anguli oris|口角下制筋|h|1|顔面神経|口角を下げ、「への字口」にする
+depressor labii inferioris|下唇下制筋|h|2|顔面神経|下唇を引き下げる
+mentalis|オトガイ筋|h|2|顔面神経|下唇を突き出し、顎先にしわをつくる
+platysma|広頸筋|h|1|顔面神経|首の皮膚を張り、口角を下げる薄い皮筋
+sternocleidomastoid|胸鎖乳突筋|h|1|副神経・頸神経|頭を反対側へ回し、首を曲げる。首の斜めの目立つ筋
+anterior belly of digastric|顎二腹筋(前腹)|h|2|下顎神経(三叉神経)|口を開け、舌骨を引き上げる
+posterior belly of digastric|顎二腹筋(後腹)|h|2|顔面神経|舌骨を後ろ上へ引く
+intermediate tendon|顎二腹筋の中間腱|h|2||前腹と後腹をつなぎ、滑車のように舌骨に留まる
+geniohyoid|オトガイ舌骨筋|h|3|第1頸神経|舌骨を前上方へ引き、嚥下を助ける
+mylohyoid|顎舌骨筋|h|2|下顎神経(三叉神経)|口の底をつくり、嚥下時に舌を持ち上げる
+stylohyoid|茎突舌骨筋|h|2|顔面神経|嚥下時に舌骨を後ろ上へ引く
+omohyoid|肩甲舌骨筋|h|2|頸神経ワナ|舌骨を引き下げる
+sternohyoid|胸骨舌骨筋|h|2|頸神経ワナ|舌骨を引き下げる
+sternothyroid|胸骨甲状筋|h|3|頸神経ワナ|喉頭を引き下げる
+thyrohyoid|甲状舌骨筋|h|3|第1頸神経|嚥下時に喉頭を引き上げる
+longus capitis|頭長筋|h|3|頸神経|頭を前に曲げる
+inferior oblique part of longus colli|頸長筋(下斜部)|h|3|頸神経|首を前に曲げ、回す
+superior oblique part of longus colli|頸長筋(上斜部)|h|3|頸神経|首を前に曲げ、横に傾ける
+vertical intermediate part of longus colli|頸長筋(垂直部)|h|3|頸神経|首を前に曲げ、頸椎を前から支える
+scalenus anterior|前斜角筋|h|3|頸神経|第1肋骨を引き上げる。後ろのすき間を腕神経叢と鎖骨下動脈が通る
+scalenus medius|中斜角筋|h|3|頸神経|第1肋骨を引き上げ、首を横に曲げる
+scalenus posterior|後斜角筋|h|3|頸神経|第2肋骨を引き上げる
+obliquus capitis inferior|下頭斜筋|h|3|後頭下神経|環椎を回し、「いいえ」の動きをつくる
+obliquus capitis superior|上頭斜筋|h|3|後頭下神経|頭を反らし、横に傾ける
+rectus capitis anterior|前頭直筋|h|3|頸神経|頭を前に傾ける
+rectus capitis lateralis|外側頭直筋|h|3|頸神経|頭を横に傾ける
+rectus capitis posterior major|大後頭直筋|h|3|後頭下神経|頭を反らし、同側へ回す
+rectus capitis posterior minor|小後頭直筋|h|3|後頭下神経|頭を反らし、位置を細かく調整する
+acromial part of deltoid|三角筋(肩峰部)|u|1|腋窩神経|腕を真横に上げる
+clavicular part of deltoid|三角筋(鎖骨部)|u|1|腋窩神経|腕を前へ上げる
+spinal part of deltoid|三角筋(肩甲棘部)|u|1|腋窩神経|腕を後ろへ引く
+supraspinatus|棘上筋|u|2|肩甲上神経|腕を横に上げ始める。回旋筋腱板の一つで、最も断裂しやすい
+infraspinatus muscle|棘下筋|u|2|肩甲上神経|腕を外へ回す(回旋筋腱板)
+subscapularis|肩甲下筋|u|3|肩甲下神経|腕を内へ回す(回旋筋腱板)
+teres major|大円筋|u|2|肩甲下神経|腕を後ろへ引き、内へ回す
+teres minor|小円筋|u|2|腋窩神経|腕を外へ回す(回旋筋腱板)
+coracobrachialis|烏口腕筋|u|3|筋皮神経|腕を前に上げ、内側へ寄せる
+long head of biceps brachii|上腕二頭筋(長頭)|u|1|筋皮神経|肘を曲げ、手のひらを上に向ける。力こぶの外側
+short head of biceps brachii|上腕二頭筋(短頭)|u|1|筋皮神経|肘を曲げ、手のひらを上に向ける。力こぶの内側
+brachialis|上腕筋|u|2|筋皮神経|二頭筋の下に隠れた、肘を曲げる最も強い筋
+lateral head of triceps brachii|上腕三頭筋(外側頭)|u|1|橈骨神経|肘を伸ばす
+long head of triceps brachii|上腕三頭筋(長頭)|u|1|橈骨神経|肘を伸ばし、腕を後ろへ引く
+medial head of triceps brachii|上腕三頭筋(内側頭)|u|2|橈骨神経|肘を伸ばす
+anconeus|肘筋|u|2|橈骨神経|肘を伸ばすのを助ける
+brachioradialis|腕橈骨筋|u|1|橈骨神経|親指を上にした状態で肘を曲げる
+extensor carpi radialis brevis|短橈側手根伸筋|u|1|橈骨神経|手首を反らす。テニス肘で痛みやすい
+extensor carpi radialis longus|長橈側手根伸筋|u|1|橈骨神経|手首を親指側へ反らす
+humeral head of extensor carpi ulnaris|尺側手根伸筋(上腕頭)|u|1|橈骨神経|手首を小指側へ反らす
+ulnar head of extensor carpi ulnaris|尺側手根伸筋(尺骨頭)|u|1|橈骨神経|手首を小指側へ反らす
+extensor digiti minimi|小指伸筋|u|1|橈骨神経|小指を伸ばす
+extensor digitorum|総指伸筋|u|1|橈骨神経|人差し指〜小指を伸ばす。手の甲に腱が浮き出る
+extensor indicis|示指伸筋|u|3|橈骨神経|人差し指だけを伸ばす
+extensor pollicis brevis|短母指伸筋|u|3|橈骨神経|親指の付け根を伸ばす
+extensor pollicis longus|長母指伸筋|u|3|橈骨神経|親指の先まで伸ばす
+abductor pollicis longus|長母指外転筋|u|3|橈骨神経|親指を外へ開く
+supinator|回外筋|u|3|橈骨神経|手のひらを上に向ける
+pronator quadratus|方形回内筋|u|3|正中神経|手のひらを下に向ける
+humeral head of pronator teres|円回内筋(上腕頭)|u|1|正中神経|手のひらを下に向け、肘を曲げる
+ulnar head of pronator teres|円回内筋(尺骨頭)|u|2|正中神経|手のひらを下に向ける
+flexor carpi radialis|橈側手根屈筋|u|1|正中神経|手首を親指側へ曲げる
+humeral head of flexor carpi ulnaris|尺側手根屈筋(上腕頭)|u|1|尺骨神経|手首を小指側へ曲げる
+ulnar head of flexor carpi ulnaris|尺側手根屈筋(尺骨頭)|u|1|尺骨神経|手首を小指側へ曲げる
+palmaris longus|長掌筋|u|1|正中神経|手首を曲げ、手のひらの腱膜を張る。欠けている人もいる
+humeroulnar head of flexor digitorum superficialis|浅指屈筋(上腕尺骨頭)|u|2|正中神経|指を第2関節で曲げる
+radial head of flexor digitorum superficialis|浅指屈筋(橈骨頭)|u|2|正中神経|指を第2関節で曲げる
+flexor digitorum profundus|深指屈筋|u|3|正中神経・尺骨神経|指を先端の関節まで曲げて握る
+flexor pollicis longus|長母指屈筋|u|3|正中神経|親指の先を曲げる
+flexor retinaculum of wrist|屈筋支帯(手首)|u|2||手根管の屋根。この下で正中神経が圧迫されると手根管症候群になる
+interosseous membrane of forearm|前腕骨間膜|u|3||橈骨と尺骨をつなぐ丈夫な膜。力を両骨に分ける
+abductor digiti minimi of hand|小指外転筋(手)|u|1|尺骨神経|小指を外へ開く
+abductor pollicis brevis|短母指外転筋|u|1|正中神経|親指を手のひらから前へ離す
+superficial head of flexor pollicis brevis|短母指屈筋(浅頭)|u|1|正中神経|親指の付け根を曲げる
+deep head of flexor pollicis brevis|短母指屈筋(深頭)|u|2|尺骨神経|親指の付け根を曲げる
+opponens pollicis|母指対立筋|u|2|正中神経|親指を他の指と向かい合わせる。「つまむ」動作の要
+oblique head of adductor pollicis|母指内転筋(斜頭)|u|3|尺骨神経|親指を手のひらへ引き寄せる
+transverse head of adductor pollicis|母指内転筋(横頭)|u|3|尺骨神経|親指を手のひらへ引き寄せる
+flexor digiti minimi brevis of hand|短小指屈筋(手)|u|1|尺骨神経|小指の付け根を曲げる
+opponens digiti minimi of hand|小指対立筋(手)|u|2|尺骨神経|小指を親指へ向かい合わせる
+set of dorsal interossei of hand|背側骨間筋(手)|u|3|尺骨神経|指を開く
+set of palmar interossei of hand|掌側骨間筋|u|3|尺骨神経|指を閉じる
+set of lumbricals of hand|虫様筋(手)|u|2|正中神経・尺骨神経|指の付け根を曲げながら指先を伸ばす
+gluteus maximus|大殿筋|l|1|下殿神経|股関節を伸ばす、人体で最も大きな単一筋。立ち上がりや階段で働く
+gluteus medius|中殿筋|l|2|上殿神経|脚を外へ開き、片足立ちで骨盤を水平に保つ
+gluteus minimus|小殿筋|l|3|上殿神経|中殿筋とともに骨盤を支える
+tensor fasciae latae|大腿筋膜張筋|l|1|上殿神経|腸脛靱帯を張り、膝と股関節を安定させる
+iliotibial tract|腸脛靱帯|l|1||太もも外側の厚い筋膜の帯。骨盤から脛骨まで続く
+piriformis|梨状筋|l|3|仙骨神経叢|股関節を外へ回す。すぐ下を坐骨神経が通る
+gemellus inferior|下双子筋|l|3|仙骨神経叢|股関節を外へ回す
+gemellus superior|上双子筋|l|3|仙骨神経叢|股関節を外へ回す
+obturator externus|外閉鎖筋|l|3|閉鎖神経|股関節を外へ回す
+obturator internus|内閉鎖筋|l|3|仙骨神経叢|股関節を外へ回し、大腿骨頭を支える
+quadratus femoris|大腿方形筋|l|3|仙骨神経叢|股関節を外へ回す
+sartorius|縫工筋|l|1|大腿神経|人体で最も長い筋。あぐらをかく動きをつくる
+rectus femoris|大腿直筋|l|1|大腿神経|膝を伸ばし、股関節を曲げる(大腿四頭筋)
+vastus intermedius|中間広筋|l|3|大腿神経|膝を伸ばす(大腿四頭筋の深部)
+vastus lateralis|外側広筋|l|1|大腿神経|膝を伸ばす、大腿四頭筋で最大の筋
+vastus medialis|内側広筋|l|1|大腿神経|膝を伸ばし、膝蓋骨が外へずれるのを防ぐ
+gracilis|薄筋|l|1|閉鎖神経|脚を内側へ寄せ、膝を曲げる
+pectineus|恥骨筋|l|2|大腿神経|脚を内側へ寄せ、股関節を曲げる
+adductor brevis|短内転筋|l|3|閉鎖神経|脚を内側へ寄せる
+adductor longus|長内転筋|l|2|閉鎖神経|脚を内側へ寄せる
+adductor magnus|大内転筋|l|3|閉鎖神経・脛骨神経|脚を内側へ寄せ、股関節を伸ばす強大な筋
+adductor minimus|小内転筋|l|3|閉鎖神経|脚を内側へ寄せる
+long head of biceps femoris|大腿二頭筋(長頭)|l|1|脛骨神経|膝を曲げ、股関節を伸ばす(ハムストリングス)
+short head of biceps femoris|大腿二頭筋(短頭)|l|2|総腓骨神経|膝を曲げる
+semimembranosus|半膜様筋|l|2|脛骨神経|膝を曲げ、股関節を伸ばす(ハムストリングス)
+semitendinosus|半腱様筋|l|1|脛骨神経|膝を曲げ、股関節を伸ばす(ハムストリングス)
+lateral head of gastrocnemius|腓腹筋(外側頭)|l|1|脛骨神経|かかとを上げ、膝を曲げる。ふくらはぎの膨らみ
+medial head of gastrocnemius|腓腹筋(内側頭)|l|1|脛骨神経|かかとを上げ、膝を曲げる。ジャンプで働く
+soleus|ヒラメ筋|l|2|脛骨神経|立位を保ち続ける持久力の筋。「第二の心臓」として血液も押し戻す
+calcaneal tendon|アキレス腱(踵骨腱)|l|1||下腿三頭筋をかかとの骨につなぐ、人体で最も太く強い腱
+plantaris|足底筋|l|2|脛骨神経|非常に細長い腱をもつ小さな筋
+popliteus|膝窩筋|l|3|脛骨神経|伸びきった膝のロックを外す
+tibialis anterior|前脛骨筋|l|1|深腓骨神経|つま先を持ち上げる。すねの前に触れる
+tibialis posterior|後脛骨筋|l|3|脛骨神経|足のアーチを吊り上げて支える
+fibularis longus|長腓骨筋|l|1|浅腓骨神経|足の裏を外へ向け、横アーチを支える
+fibularis brevis|短腓骨筋|l|2|浅腓骨神経|足の裏を外へ向ける
+fibularis tertius|第三腓骨筋|l|2|深腓骨神経|足首を反らし、外へ向ける
+extensor digitorum longus|長趾伸筋|l|1|深腓骨神経|足の指を伸ばし、足首を反らす
+extensor hallucis longus|長母趾伸筋|l|2|深腓骨神経|足の親指を反らす
+extensor digitorum brevis|短趾伸筋|l|2|深腓骨神経|足の指を伸ばす
+extensor hallucis brevis|短母趾伸筋|l|2|深腓骨神経|足の親指を伸ばす
+flexor digitorum longus|長趾屈筋|l|3|脛骨神経|足の指を曲げ、地面をつかむ
+flexor hallucis longus|長母趾屈筋|l|3|脛骨神経|足の親指を曲げ、歩行の蹴り出しをつくる
+interosseous membrane of leg|下腿骨間膜|l|3||脛骨と腓骨をつなぐ丈夫な膜
+abductor digiti minimi of foot|小趾外転筋|l|1|外側足底神経|足の小指を外へ開く
+abductor hallucis|母趾外転筋|l|1|内側足底神経|足の親指を開き、内側アーチを支える
+flexor digitorum brevis|短趾屈筋|l|1|内側足底神経|足の指を曲げる
+flexor accessorius|足底方形筋|l|2|外側足底神経|長趾屈筋の引く向きをまっすぐに補正する
+flexor digiti minimi brevis of foot|短小趾屈筋|l|3|外側足底神経|足の小指を曲げる
+opponens digiti minimi of foot|小趾対立筋|l|3|外側足底神経|第5中足骨を内側へ引く
+lateral head of flexor hallucis brevis|短母趾屈筋(外側頭)|l|3|足底神経|足の親指の付け根を曲げる
+medial head of flexor hallucis brevis|短母趾屈筋(内側頭)|l|3|内側足底神経|足の親指の付け根を曲げる
+oblique head of adductor hallucis|母趾内転筋(斜頭)|l|3|外側足底神経|足の親指を内へ寄せ、アーチを支える
+transverse head of adductor hallucis|母趾内転筋(横頭)|l|3|外側足底神経|足の横アーチを支える
+first lumbrical of foot|第1虫様筋(足)|l|2|内側足底神経|足の指の付け根を曲げる
+second lumbrical of foot|第2虫様筋(足)|l|2|外側足底神経|足の指の付け根を曲げる
+third lumbrical of foot|第3虫様筋(足)|l|2|外側足底神経|足の指の付け根を曲げる
+fourth lumbrical of foot|第4虫様筋(足)|l|2|外側足底神経|足の指の付け根を曲げる
+first plantar interosseous of foot|第1底側骨間筋|l|3|外側足底神経|足の指を閉じる
+second plantar interosseous of foot|第2底側骨間筋|l|3|外側足底神経|足の指を閉じる
+third plantar interosseous of foot|第3底側骨間筋|l|3|外側足底神経|足の指を閉じる
+set of dorsal interossei of foot|背側骨間筋(足)|l|3|外側足底神経|足の指を開く
+long plantar ligament|長足底靱帯|l|3||足の裏で縦アーチを支える長い靱帯
+coccygeus|尾骨筋|p|3|仙骨神経叢|骨盤の底を後ろから支える
+iliococcygeus|腸骨尾骨筋|p|3|陰部神経・仙骨神経|骨盤内臓器を下から支える(肛門挙筋)
+pubococcygeus|恥骨尾骨筋|p|3|陰部神経・仙骨神経|骨盤底を引き締める(肛門挙筋)
+puborectalis|恥骨直腸筋|p|3|陰部神経・仙骨神経|直腸を前へ引いて折り曲げ、便をとどめる
+external anal sphincter|外肛門括約筋|p|3|陰部神経|意識して肛門を閉じる
+tendinous arch of levator ani|肛門挙筋腱弓|p|3||肛門挙筋が起こる腱のアーチ
