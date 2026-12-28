@@ -21,6 +21,9 @@ function colour(p){
 /* ---------- 舞台 ---------- */
 const cv=$('cv'),stage=$('stage');
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
+/* 画面の形: tall=下にパネル、low=背の低い横長、どちらでもなければPC */
+const mqLow=matchMedia('(max-height:519px)'),mqNar=matchMedia('(max-width:899px)');
+const low=()=>mqLow.matches,tall=()=>mqNar.matches&&!mqLow.matches,touch=matchMedia('(pointer:coarse)').matches;
 const small=Math.min(innerWidth,innerHeight)<600;
 R.setPixelRatio(Math.min(devicePixelRatio,small?1.75:2));
 R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
@@ -166,21 +169,24 @@ function step(dt){
 /* ---------- カメラ ---------- */
 // 動きの終わった位置での外形
 const boxOf=ps=>{const b=new THREE.Box3();for(const p of ps){const d=p.drag.clone(),e=S.mode==='r'?p.er:p.es;if(e)d.addScaledVector(e,S.expT);b.union(p.box.clone().translate(d))}return b};
-let fly=null;
+let fly=null,lastFit=null;
+ctl.addEventListener('start',()=>{lastFit=null});
 function look(box,az,el,now){
   const c=box.getCenter(new V3()),s=box.getSize(new V3());let d=cam.position.clone().sub(ctl.target);
   let a=az==null?Math.atan2(d.x,d.z):az*Math.PI/180,e=el==null?(az==null?Math.asin(THREE.MathUtils.clamp(d.y/d.length(),-1,1)):.03):el*Math.PI/180;
   const f=Math.tan(cam.fov*Math.PI/360),w=Math.abs(Math.cos(a))*s.x+Math.abs(Math.sin(a))*s.z,W=stage.clientWidth,H=stage.clientHeight;
-  const cardH=!$('card').hidden&&W<700?$('card').offsetHeight/H:0,free=1-cardH;
-  const dist=Math.max(s.y/2/f/free,w/2/f/cam.aspect/(W>700?.86:.8),22/f)*1.1+Math.min(s.x,s.z)*.5;
-  const dir=new V3(Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e));c.y-=cardH*dist*f;
+  lastFit={box:box.clone(),az,el};
+  const it=tall()?(sheet===2?10:44):low()?(innerWidth<720?8:50):0,ib=tall()?$('tools').offsetHeight+16:low()?10:0,free=Math.max(.3,1-(it+ib)/H);
+  const dist=Math.max(s.y/2/f/free,w/2/f/cam.aspect/(W>700?.86:tall()&&W<480&&sheet<2?.7:.8),22/f)*1.1+Math.min(s.x,s.z)*.5;
+  const dir=new V3(Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e));c.y-=(ib-it)/H*dist*f;
   const P=c.clone().addScaledVector(dir,dist);
   if(now||calm){cam.position.copy(P);ctl.target.copy(c);fly=null}else fly={t:0,p0:cam.position.clone(),c0:ctl.target.clone(),P,c};need();
 }
 const shown=()=>parts.filter(p=>p.t>.3);
 const fit=(az,el)=>{const s=S.tour?[...S.tour]:shown();if(s.length)look(boxOf(s),az,el)};
 const fitExploded=()=>{const s=shown();if(s.length)look(boxOf(s))};
-function size(){const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();need();labels()}
+function size(){const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();need();labels();
+  if(window.__app){if(lastFit)look(lastFit.box,lastFit.az,lastFit.el,true);draw()}} // 向きやパネルの高さが変わったら収め直す
 const ro=new ResizeObserver(size);ro.observe(stage);
 
 /* ---------- 名札 ---------- */
@@ -191,12 +197,13 @@ function labels(){
 }
 const tv=new V3();
 function drawLabels(){
-  const W=stage.clientWidth,H=stage.clientHeight,top=W<820?90:96;
+  const W=stage.clientWidth,T=tall(),L=low(),H=stage.clientHeight-(T?$('tools').offsetHeight+10:0),top=T||L?(T&&sheet===2?8:50):96;
+  const lx0=y=>T?8:L?(y<190?146:8):y<384?112:8,rx0=y=>(T&&sheet<2&&W<480&&y<275)||(L&&innerWidth<720&&y<240)?60:8;
   for(const o of labs){tv.copy(o.p.c).add(o.p.mesh.position).sub(o.p.o).project(cam);o.x=(tv.x+1)/2*W;o.y=(1-tv.y)/2*H}
   const mx=labs.reduce((a,o)=>a+o.x,0)/(labs.length||1);
   const side=[labs.filter(o=>o.x<mx||labs.length<2&&o.x>W/2),0];side[1]=labs.filter(o=>!side[0].includes(o));
-  side.forEach((s,i)=>{s.sort((a,b)=>a.y-b.y);let y=top+(i?0:W<820?170:210);if(s.length*28+y>H-10)y=Math.max(top,H-10-s.length*28);
-    for(const o of s){const ly=Math.min(Math.max(y,o.y-12),H-30);y=ly+28;const off=Math.min(W*.2,150);const lx=i?Math.min(W-o.w-(W<=480&&ly<260?58:8),Math.max(o.x+off,W*.6)):Math.max(ly<(W<820?250:384)?(W<820?92:112):8,Math.min(o.x-off-o.w,W*.4-o.w));
+  side.forEach((s,i)=>{s.sort((a,b)=>a.y-b.y);let y=top+(i||T||L?0:210);if(s.length*28+y>H-10)y=Math.max(top,H-10-s.length*28);
+    for(const o of s){const ly=Math.min(Math.max(y,o.y-12),H-30);y=ly+28;const off=Math.min(W*.2,150);const lx=i?Math.min(W-o.w-rx0(ly),Math.max(o.x+off,W*.6)):Math.max(lx0(ly),Math.min(o.x-off-o.w,W*.4-o.w));
       o.e.style.transform=`translate(${lx}px,${ly}px)`;o.l.setAttribute('x1',i?lx:lx+o.w);o.l.setAttribute('y1',ly+12);o.l.setAttribute('x2',o.x);o.l.setAttribute('y2',o.y)}});
 }
 
@@ -241,12 +248,13 @@ function hit(x,y){
     if(cutting&&plane.distanceToPoint(h.point)<0)continue;const d=h.distance-(p.sys==='skin'?8:0);if(d<bd){bd=d;best={p,point:h.point}}}
   return best;
 }
-let down=null,drag=null,hov=0;
-cv.addEventListener('pointerdown',e=>{fly=null;$('tip').hidden=true;down={x:e.clientX,y:e.clientY,id:e.pointerId,far:false};
+let down=null,drag=null,hov=0;const fingers=new Set();
+for(const t of['pointerup','pointercancel'])addEventListener(t,e=>fingers.delete(e.pointerId),true);
+cv.addEventListener('pointerdown',e=>{fingers.add(e.pointerId);if(fingers.size>1){if(down)down.far=true;return}fly=null;$('tip').hidden=true;down={x:e.clientX,y:e.clientY,id:e.pointerId,far:false};
   if(S.tool==='move'&&e.isPrimary&&e.button===0){const h=hit(e.clientX,e.clientY);if(h){ctl.enabled=false;const ps=scopeOf(h.p);if(S.one!==h.p)select(h.p);
     drag={ps,from:ps.map(p=>p.drag.clone()),pl:new THREE.Plane().setFromNormalAndCoplanarPoint(cam.getWorldDirection(new V3()),h.point),p0:h.point.clone()};cv.setPointerCapture(e.pointerId)}}},true);
 cv.addEventListener('pointermove',e=>{
-  if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)down.far=true;
+  if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>(e.pointerType==='mouse'?6:11))down.far=true;
   if(drag&&down&&down.far){const r=cv.getBoundingClientRect();mp.set((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2);ray.setFromCamera(mp,cam);const q=ray.ray.intersectPlane(drag.pl,new V3());if(q){q.sub(drag.p0);drag.ps.forEach((p,i)=>p.drag.copy(drag.from[i]).add(q));moving=true;need(true)}return}
   if(e.pointerType==='mouse'&&!e.buttons){clearTimeout(hov);const x=e.clientX,y=e.clientY;hov=setTimeout(()=>{const h=hit(x,y),t=$('tip');t.hidden=!h;cv.style.cursor=h?(S.tool==='move'?'grab':'pointer'):'';if(h){t.textContent=(S.tool==='cut'?'外す: ':'')+h.p.name;const r=stage.getBoundingClientRect();t.style.transform=`translate(${Math.min(x-r.left+14,r.width-t.offsetWidth-6)}px,${Math.max(4,y-r.top-34)}px)`}},35)}});
 const up=e=>{if(drag){if(down&&down.far){hist.push({t:'mv',p:drag.ps,from:drag.from});future.length=0;after()}drag=null;ctl.enabled=true;down=null;return}
@@ -268,7 +276,22 @@ $('c-ghost').onclick=()=>{S.ghost=!S.ghost;card();refresh()};
 $('c-zoom').onclick=()=>look(boxOf(S.sel));
 const tabs=['show','split','how','find'];
 function tab(t){for(const k of tabs){$('tb-'+k).setAttribute('aria-selected',k===t);$('p-'+k).hidden=k!==t}if(t!=='how'&&S.tour){endTour();refresh();fit(0)}if(t==='find'&&matchMedia('(hover:hover)').matches)$('q').focus()}
-tabs.forEach(k=>$('tb-'+k).onclick=()=>tab(k));
+tabs.forEach(k=>$('tb-'+k).onclick=()=>{const was=$('tb-'+k).getAttribute('aria-selected')==='true';tab(k);if(sheet===0)setSheet(1);else if(was&&tall())setSheet(0)});
+
+/* 下のパネル: つまみを引くか押すと、閉じる・中・大の3段階で高さが変わる */
+let sheet=1;const HS=()=>[$('grip').offsetHeight+$('tabs').offsetHeight,Math.round(innerHeight*.4),Math.round(innerHeight*.72)];
+const root_=document.documentElement.style;
+function setSheet(n){sheet=n;root_.setProperty('--sheet',HS()[n]+'px');document.documentElement.dataset.sheet=n;$('grip').setAttribute('aria-expanded',n>0)}
+const resheet=()=>{if(tall())setSheet(sheet);else root_.removeProperty('--sheet')};
+addEventListener('resize',resheet);
+{let g=null;const gr=$('grip');
+gr.addEventListener('pointerdown',e=>{g={y:e.clientY,h:$('side').offsetHeight,m:false};gr.setPointerCapture(e.pointerId)});
+gr.addEventListener('pointermove',e=>{if(!g)return;const d=g.y-e.clientY;if(Math.abs(d)>5)g.m=true;if(g.m){g.now=Math.min(HS()[2],Math.max(HS()[0],g.h+d));root_.setProperty('--sheet',g.now+'px')}});
+gr.addEventListener('pointerup',()=>{if(g&&g.m){const a=HS();setSheet(a.map((v,i)=>[Math.abs(v-g.now),i]).sort((p,q)=>p[0]-q[0])[0][1]);g.done=true}const was=g&&g.m;g=null;gr.dataset.drag=was?'1':''});
+gr.addEventListener('pointercancel',()=>{g=null;resheet()});
+gr.addEventListener('click',()=>{if(gr.dataset.drag){gr.dataset.drag='';return}setSheet(sheet===1?2:sheet===2?0:1)})}
+const roCard=new ResizeObserver(()=>root_.setProperty('--card',tall()&&!$('card').hidden?$('card').offsetHeight+'px':'0px'));roCard.observe($('card'));
+$('q').addEventListener('focus',()=>{if(tall())setSheet(2)});
 
 const inY=(a,b)=>p=>p.c.y>a&&p.c.y<b,is=(...s)=>p=>s.includes(p.sys);
 const PRE=[['全身',null,0],['骨格',is('bone','cart','tooth'),0],['内臓',is('digest','resp','urin','heart','endo','lymph','genital'),0],
@@ -338,7 +361,7 @@ function draw(){
   R.render(scene,cam);if(labs.length)drawLabels();
 }
 window.__app={settle(){for(let i=0;i<80;i++)step(.05);if(fly){cam.position.copy(fly.P);ctl.target.copy(fly.c);fly=null}ctl.update();draw();draw()},S,parts,byKey,cam,ctl,step,draw,hit,look,frame};
-size();cam.position.set(-900,1000,4300);ctl.target.set(0,830,0);
+resheet();size();cam.position.set(-900,1000,4300);ctl.target.set(0,830,0);
 if(!window.__still)R.setAnimationLoop(frame);
 
 (async()=>{
@@ -347,6 +370,6 @@ if(!window.__still)R.setAnimationLoop(frame);
     for(let i=0;i<FILES.length;i++){$('loadt').textContent=FILES[i][2]+'を読み込んでいます';const a=await jobs[i];let t=performance.now();
       for(const p of a){build(p,D);p.mesh.visible=false;if(performance.now()-t>30){await new Promise(r=>setTimeout(r));t=performance.now()}}
       if(first){first=false;$('load').style.inset='auto 0 14px 0';look(boxOf(parts),-18,2,true)}refresh()}
-    plan();sysUI();search();$('load').hidden=true;$('count').textContent=`${parts.length}パーツ。クリックで名前と働き、ダブルクリックで外す`;refresh();look(boxOf(parts),-18,2,true);window.__ready=true;
+    plan();sysUI();search();$('load').hidden=true;$('count').textContent=`${parts.length}パーツ。${touch?'タップで名前と働き、ダブルタップで外す':'クリックで名前と働き、ダブルクリックで外す'}`;refresh();look(boxOf(parts),-18,2,true);window.__ready=true;
   }catch(e){console.error(e);$('loadt').textContent='読み込めませんでした。通信を確かめて、ページを開き直してください。'}
 })();
